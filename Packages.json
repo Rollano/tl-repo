@@ -1,7 +1,6 @@
 {
-  "schema_version": 1,
+  "schema": 1,
   "repository": "TermLauncher Official Repository",
   "distribution": "stable",
-  "generated_at": null,
   "packages": []
 }

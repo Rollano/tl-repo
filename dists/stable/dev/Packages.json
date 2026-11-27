@@ -1,9 +1,17 @@
 {
-  "schema_version": 1,
+  "schema": 1,
   "distribution": "stable",
   "channel": "dev",
-  "architecture": [
-    "aarch64"
-  ],
-  "packages": []
+  "packages": [
+    {
+      "name": "git-tools",
+      "version": "1.0.0",
+      "arch": "all",
+      "description": "Rootless Git workspace inspection helpers for TermLauncher",
+      "file": "git-tools-1.0.0.tlpkg",
+      "size": 2028,
+      "sha256": "adcdd0b4028fd468eab65462e921525b2e21b819198954b461d4a8d1b80c69c3",
+      "dependencies": []
+    }
+  ]
 }
