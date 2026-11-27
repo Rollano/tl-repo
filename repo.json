@@ -1,0 +1,36 @@
+{
+  "name": "TermLauncher Official Repository",
+  "id": "termlauncher-official",
+  "description": "Official package repository for TermLauncher",
+  "schema_version": 1,
+  "repository_version": 1,
+  "base_url": "https://rollano.github.io/tl-repo/",
+  "distribution": "stable",
+  "architecture": [
+    "aarch64"
+  ],
+  "package_format": "tlpkg",
+  "package_index": "Packages.json",
+  "channels": [
+    "main",
+    "dev",
+    "net",
+    "security"
+  ],
+  "channel_indexes": {
+    "main": "dists/stable/main/Packages.json",
+    "dev": "dists/stable/dev/Packages.json",
+    "net": "dists/stable/net/Packages.json",
+    "security": "dists/stable/security/Packages.json"
+  },
+  "integrity": {
+    "algorithm": "sha256",
+    "required": true
+  },
+  "signing": {
+    "required": false,
+    "status": "not-configured",
+    "key_directory": "keys/"
+  },
+  "status": "initialized-empty"
+}
