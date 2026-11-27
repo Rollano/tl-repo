@@ -12,6 +12,16 @@
       "size": 2028,
       "sha256": "adcdd0b4028fd468eab65462e921525b2e21b819198954b461d4a8d1b80c69c3",
       "dependencies": []
+    },
+    {
+      "name": "nettools",
+      "version": "1.0.0",
+      "arch": "all",
+      "description": "Read-only network diagnostics: local/public IP, interfaces, gateway and DNS",
+      "file": "nettools-1.0.0.tlpkg",
+      "size": 1984,
+      "sha256": "e338184965c5cd385f3b5ab373730f4b03f3f4ee450f0e1b155d1c05c6d6998b",
+      "dependencies": []
     }
   ]
 }
