@@ -19,8 +19,8 @@
       "arch": "all",
       "description": "Read-only network diagnostics: local/public IP, interfaces, gateway and DNS",
       "file": "nettools-1.0.0.tlpkg",
-      "size": 1985,
-      "sha256": "f619758fc9fb6ff4d14a72766225d777112a3b869db94e63640088639bbb0674",
+      "size": 1984,
+      "sha256": "c84f2c03c1963dcea35512ff631ac881fe770a5845b11116854576d2048c387f",
       "dependencies": []
     }
   ]
