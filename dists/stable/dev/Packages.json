@@ -15,16 +15,6 @@
       "dependencies": [],
       "archive": "pool/dev/git-tools-1.0.0.tlpkg",
       "sha256": "df651ab6aef6846275a153d989713d17ef969805345a5dd4be2c2fbc45b94e27"
-    },
-    {
-      "name": "nettools",
-      "version": "1.0.1",
-      "architecture": "all",
-      "channel": "dev",
-      "description": "Read-only network diagnostics: local/public IP, interfaces, gateway and DNS",
-      "dependencies": [],
-      "archive": "pool/dev/nettools-1.0.1.tlpkg",
-      "sha256": "2d4cafc9e6ec64f4225971f1e305f8459d015350bd8f23b5ef8e88a286e34bd1"
     }
   ]
 }
