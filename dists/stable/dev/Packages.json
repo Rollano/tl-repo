@@ -1,28 +1,28 @@
-
 {
-  "schema": 1,
+  "schema_version": 1,
   "distribution": "stable",
   "channel": "dev",
+  "architecture": ["aarch64"],
   "packages": [
     {
       "name": "git-tools",
       "version": "1.0.0",
-      "arch": "all",
+      "architecture": "all",
+      "channel": "dev",
       "description": "Rootless Git workspace inspection helpers for TermLauncher",
-      "file": "git-tools-1.0.0.tlpkg",
-      "size": 2028,
-      "sha256": "adcdd0b4028fd468eab65462e921525b2e21b819198954b461d4a8d1b80c69c3",
-      "dependencies": []
+      "dependencies": [],
+      "archive": "pool/dev/git-tools-1.0.0.tlpkg",
+      "sha256": "adcdd0b4028fd468eab65462e921525b2e21b819198954b461d4a8d1b80c69c3"
     },
     {
       "name": "nettools",
       "version": "1.0.0",
-      "arch": "all",
+      "architecture": "all",
+      "channel": "dev",
       "description": "Read-only network diagnostics: local/public IP, interfaces, gateway and DNS",
-      "file": "nettools-1.0.0.tlpkg",
-      "size": 1984,
-      "sha256": "c84f2c03c1963dcea35512ff631ac881fe770a5845b11116854576d2048c387f",
-      "dependencies": []
+      "dependencies": [],
+      "archive": "pool/dev/nettools-1.0.0.tlpkg",
+      "sha256": "c84f2c03c1963dcea35512ff631ac881fe770a5845b111168576d2048c387f"
     }
   ]
 }
