@@ -18,13 +18,13 @@
     },
     {
       "name": "nettools",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "architecture": "all",
       "channel": "dev",
       "description": "Read-only network diagnostics: local/public IP, interfaces, gateway and DNS",
       "dependencies": [],
-      "archive": "pool/dev/nettools-1.0.0.tlpkg",
-      "sha256": "ab00c04208da96373dd0a9356d49092bb649f0d8da5f30e647963a42c7897aef"
+      "archive": "pool/dev/nettools-1.0.1.tlpkg",
+      "sha256": "2d4cafc9e6ec64f4225971f1e305f8459d015350bd8f23b5ef8e88a286e34bd1"
     }
   ]
 }
