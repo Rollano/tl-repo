@@ -14,7 +14,7 @@
       "description": "Rootless Git workspace inspection helpers for TermLauncher",
       "dependencies": [],
       "archive": "pool/dev/git-tools-1.0.0.tlpkg",
-      "sha256": "adcdd0b4028fd468eab65462e921525b2e21b819198954b461d4a8d1b80c69c3"
+      "sha256": "df651ab6aef6846275a153d989713d17ef969805345a5dd4be2c2fbc45b94e27"
     },
     {
       "name": "nettools",
@@ -24,7 +24,7 @@
       "description": "Read-only network diagnostics: local/public IP, interfaces, gateway and DNS",
       "dependencies": [],
       "archive": "pool/dev/nettools-1.0.0.tlpkg",
-      "sha256": "c84f2c03c1963dcea35512ff631ac881fe770a5845b11116854576d2048c387f"
+      "sha256": "ab00c04208da96373dd0a9356d49092bb649f0d8da5f30e647963a42c7897aef"
     }
   ]
 }
