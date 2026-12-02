@@ -18,13 +18,13 @@
     },
     {
       "name": "nmap",
-      "version": "7.993.1",
+      "version": "7.993.2",
       "architecture": "aarch64",
       "channel": "main",
-      "description": "Android ARM64 Nmap scanner with Termux-style linker launch and bundled runtime.",
+      "description": "Android ARM64 Nmap scanner with credential-storage staging and bundled runtime.",
       "dependencies": [],
-      "archive": "pool/main/nmap-7.993.1-android-arm64.tlpkg",
-      "sha256": "e44f2b5c2eb5574a53eb2ceeb98df0dcbeeddbf8a13b0c8ff053cfffa8872ac6"
+      "archive": "pool/main/nmap-7.993.2-android-arm64.tlpkg",
+      "sha256": "aa15a6aa9facc14fc1bdd0c6d0221e53c06035c2fd1a1d6322dec9e65dbea9c2"
     }
   ]
 }
