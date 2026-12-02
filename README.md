@@ -6,7 +6,7 @@ Independent HTTPS package repository for TermLauncher.
 Published packages:
 
 - `tl-tree 1.0.0` — list files under a directory.
-- `nmap 7.993` — Android ARM64 Nmap package with bundled runtime libraries; rootless TCP connect scans are supported.
+- `nmap 7.993.1` — Android ARM64 Nmap package with bundled runtime libraries; rootless TCP connect scans are supported.
 - `git-tools 1.0.0` — inspect Git workspaces.
 
 ## Layout
