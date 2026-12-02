@@ -5,5 +5,16 @@
   "architecture": [
     "aarch64"
   ],
-  "packages": []
+  "packages": [
+    {
+      "name": "tl-tree",
+      "version": "1.0.0",
+      "architecture": "all",
+      "channel": "main",
+      "description": "List files under a directory up to three levels deep.",
+      "dependencies": [],
+      "archive": "pool/main/tl-tree-1.0.0.tlpkg",
+      "sha256": "59d60254e31d2a5846e2555fa4153f199a1fa380ad73fa3802bc827f9f9e44c4"
+    }
+  ]
 }
